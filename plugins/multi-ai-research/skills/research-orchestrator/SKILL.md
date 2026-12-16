@@ -511,7 +511,7 @@ If NotebookLM is included for this project (brownfield, ebook with private corpu
 
 > "Additionally for NotebookLM: upload the relevant private corpus to a NotebookLM notebook, then run the prompt from `02a-prompts-notebooklm.md`. Save output as `02-notebooklm.md`."
 
-If Phase 1 assigned **ChatGPT** (per the Step 0.3 inventory — the only OpenAI-lineage lane; the assignment rule expects it whenever the operator holds it):
+If Phase 1 assigned **ChatGPT** (the only OpenAI-lineage lane; the kickoff adds it when the operator asks, or when that is what reaches three runnable lanes):
 
 > "Additionally open **ChatGPT** (Deep Research): paste contents of `02a-prompts-chatgpt.md`. Submit. Save output as `02-chatgpt.md`."
 

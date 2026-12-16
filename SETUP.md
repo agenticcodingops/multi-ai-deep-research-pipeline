@@ -26,7 +26,7 @@ Start minimal; add pieces as the value proves itself. You do **not** need everyt
 
 ## 1. Accounts & subscriptions
 
-The pipeline fans one question out to several "deep research" tools, then synthesises. You need at least **three lanes** for the contradiction matrix to be meaningful; the standard set is five, with ChatGPT as an optional sixth.
+The pipeline fans one question out to several deep-research tools, then synthesises. A kickoff needs at least three runnable lanes, and at least two of those are evidence or decorrelated. The default plan is Perplexity, Gemini, Grok, Claude, and DeepSeek. It adds ChatGPT or NotebookLM when you ask, or when that is what reaches three runnable lanes.
 
 > **Prices checked July 2026.** Every figure below will drift — verify against each vendor's current pricing before subscribing. Stale pricing is the fastest way for a setup guide to lose your trust, so treat this table as shape, not gospel.
 
@@ -37,12 +37,12 @@ The pipeline fans one question out to several "deep research" tools, then synthe
 | **Gemini** (Google) | Fan-out lane — breadth, long context; also NotebookLM | Pro | $20/mo |
 | **Grok** (xAI) | Fan-out lane — recency, X/community signal | paid tier with DeepSearch | ~$30/mo |
 | **DeepSeek** — the decorrelated lane | **The key upgrade** — a non-Western-lineage model whose errors don't correlate with the others' | free web UI; or Western-hosted API / self-hosted | $0–20/mo |
-| *Optional 6th:* **ChatGPT** (OpenAI) | Extra fan-out lane — enterprise/regulated-industry contrast; paid tier fixes free-tier truncation | paid tier | $20+/mo |
+| **ChatGPT** (OpenAI) | Fan-out lane — enterprise and regulated-industry contrast. The default plan adds it when you ask, or when that is what reaches three runnable lanes. A paid tier avoids the free-tier truncation. | paid tier | $20+/mo |
 | *Optional:* NotebookLM | Source-grounded sanity check over your own documents (free with Gemini) | included | $0 |
 
-**Minimum to start:** Claude + any 2 of the others. **Standard:** the five lanes. **Full:** five + ChatGPT.
+**At least three runnable lanes, including Claude on the web with extended thinking.** The default plan is the five above. ChatGPT and NotebookLM join that plan when you ask, or when fewer than three lanes would otherwise be runnable.
 
-> ⚠️ **Jurisdiction rule:** DeepSeek, Kimi, and Qwen are China-hosted. What matters is where your prompt data goes, not whose model it is — so for anything sensitive, keep the decorrelated lane but route it through self-hosted or Western-hosted inference instead of the consumer web UI (see §7). Italy's data regulator restricted DeepSeek's consumer service in 2025; check your own jurisdiction's stance.
+> ⚠️ **Jurisdiction rule:** the decorrelated lane in this release is DeepSeek, and its consumer web UI is China-hosted. What matters is where your prompt data goes, not whose model it is — so for anything sensitive, keep the lane but route it through self-hosted or Western-hosted inference instead of the consumer web UI (see §7). Italy's data regulator restricted DeepSeek's consumer service in 2025; check your own jurisdiction's stance. Kimi and Qwen are not Phase 2 agents in this tree.
 
 ---
 

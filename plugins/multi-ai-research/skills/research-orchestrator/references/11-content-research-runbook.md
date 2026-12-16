@@ -192,7 +192,7 @@ The orchestrator's Phase 1 output produces ready-to-paste Phase 2 prompts per ag
 | 3 | Grok DeepSearch (SuperGrok) | Reddit, X community sentiment, recent reviews | `02-grok.md` |
 | 4 | Claude, strongest available model (web search, separate tab from this project) | Cross-cutting synthesis, contrarian framing | `02-claude.md` |
 | 5 | **🆕 DeepSeek (chat.deepseek.com web UI, DeepThink mode)** | **Error decorrelation — non-Western training lineage** | `02-deepseek.md` |
-| 6 | ChatGPT Deep Research — include whenever the agent-access inventory (Step 0.3) shows the operator has it | The only OpenAI-lineage lane: leaving it out drops a whole training lineage from the fan-out | `02-chatgpt.md` |
+| 6 | ChatGPT Deep Research — the kickoff adds it when the operator asks, or when that is what reaches three runnable lanes | The only OpenAI-lineage lane | `02-chatgpt.md` |
 
 For non-confidential content research (which is most content projects — hair products, health, biohacking, methodology), the DeepSeek web UI is the right tool. For any confidential content (client data, HIPAA-equivalent material, business-sensitive context), the question is where the prompt data goes, not whose model it is — keep the lane but change the route: a Western-hosted DeepSeek API (confirm the hosting region) or self-hosted inference. Drop the lane only when neither route is available.
 
@@ -210,7 +210,7 @@ Files follow the standard convention: prompts staged as `02a-prompts-<lane_id>.m
 
 **WordPress SEO (06):**
 - 6th agent (on top of the 5-agent base): Perplexity in STANDARD (not Deep Research) mode — runs the "top 10 Google UK results for <primary keyword>" query to surface what competitors say. Output as `02-serp-analysis.md`. Critical for differentiation.
-- ChatGPT Deep Research (7th, optional if not already in the base stack per the inventory) — enterprise/regulated-industry contrast and the OpenAI lineage
+- ChatGPT Deep Research, when the kickoff selected it and it is not already in the base stack — enterprise and regulated-industry contrast, and the OpenAI lineage
 
 **Market / product research with affiliate links:**
 - Same as WordPress SEO above
