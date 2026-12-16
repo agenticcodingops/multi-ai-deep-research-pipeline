@@ -2,7 +2,9 @@
 
 [![CI](https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/actions/workflows/ci.yml)
 
-A six-phase methodology — packaged as a Claude plugin — for research you can defend: **decompose** a question into sub-questions that demand verdicts, **fan out** to five independent deep-research AI lanes in parallel, build a **contradiction matrix** from their answers, **verify** every load-bearing citation, have a Chairman model **synthesise** a dossier under strict rules, then **route** that one dossier into whatever deliverables you need.
+A six-phase methodology — packaged as a Claude plugin — for research you can defend: **decompose** a question into sub-questions that demand verdicts, **fan out** in parallel to independent deep-research lanes, build a **contradiction matrix** from their answers, **verify** every load-bearing citation, have a Chairman model **synthesise** a dossier under strict rules, then **route** that one dossier into whatever deliverables you need.
+
+Plugin **1.3.1** (2026-07-26) is the release in this tree. Phase 2 accepts Perplexity, Gemini, Grok, Claude, ChatGPT, DecorrelatedLane, NotebookLM, Elicit, and Consensus. The DecorrelatedLane slot is DeepSeek. A kickoff needs at least three runnable lanes. Claims for the site are in [docs/site/facts.md](docs/site/facts.md), and the phase order is in [docs/site/how-it-works.md](docs/site/how-it-works.md).
 
 The design premise: models that agree can be wrong together. So the pipeline includes a decorrelated lane from a different training lineage, preserves disagreement instead of averaging it away, and makes every important citation prove itself — the fabricated ones go in a rejected-sources log you keep.
 
@@ -19,7 +21,7 @@ That installs all three skills — `research-kickoff-builder` (interviews you in
 
 ## What it costs to run
 
-Roughly **$80–110/month** for the standard five-lane setup (Claude, Perplexity, Gemini, Grok, plus a free or cheap DeepSeek route), or nearly free at minimum viable with three lanes. Dated price table and tiers: [SETUP.md](SETUP.md).
+Roughly **$80–110/month** for the default plan (Claude, Perplexity, Gemini, Grok, plus a free or cheap DeepSeek route), or nearly free at minimum viable with three lanes. Dated price table and tiers: [SETUP.md](SETUP.md).
 
 ## Where to start
 

@@ -125,7 +125,7 @@ Do not answer the questions. Plan only.
 
 ## Phase 2 — Fan-out prompt (universal across agents)
 
-**Tools:** Perplexity, Gemini, Grok, Claude+web, ChatGPT, **+ the decorrelated lane** (DeepSeek self-hosted), optionally NotebookLM · **Run:** all in parallel browser tabs within 60s · **Output:** `02-<agent>.md`
+**Tools:** Perplexity, Gemini, Grok, Claude+web, ChatGPT, **+ the decorrelated lane** (DeepSeek self-hosted), optionally NotebookLM · **Run:** all in parallel browser tabs within 60s · **Output:** `02-<lane_id>.md`
 
 ```
 Research question: <SUB_QUESTION>

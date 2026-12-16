@@ -26,7 +26,7 @@ Start minimal; add pieces as the value proves itself. You do **not** need everyt
 
 ## 1. Accounts & subscriptions
 
-The pipeline fans one question out to several "deep research" tools, then synthesises. You need at least **three lanes** for the contradiction matrix to be meaningful; the standard set is five, with ChatGPT as an optional sixth.
+The pipeline fans one question out to several deep-research tools, then synthesises. A kickoff needs at least three runnable lanes, and at least two of those are evidence or decorrelated. The default plan selects Perplexity, Gemini, Grok, Claude, and DeepSeek when they are available. It adds ChatGPT, then NotebookLM, when you ask or when that is what reaches three runnable lanes. A client pitch also selects NotebookLM. A health kickoff also selects NotebookLM, Elicit, and Consensus. If fewer than two selected lanes are evidence or decorrelated, it adds the first available agent not yet selected, in the order Perplexity, Gemini, ChatGPT, NotebookLM, Elicit, and Consensus.
 
 > **Prices checked July 2026.** Every figure below will drift — verify against each vendor's current pricing before subscribing. Stale pricing is the fastest way for a setup guide to lose your trust, so treat this table as shape, not gospel.
 
@@ -37,12 +37,12 @@ The pipeline fans one question out to several "deep research" tools, then synthe
 | **Gemini** (Google) | Fan-out lane — breadth, long context; also NotebookLM | Pro | $20/mo |
 | **Grok** (xAI) | Fan-out lane — recency, X/community signal | paid tier with DeepSearch | ~$30/mo |
 | **DeepSeek** — the decorrelated lane | **The key upgrade** — a non-Western-lineage model whose errors don't correlate with the others' | free web UI; or Western-hosted API / self-hosted | $0–20/mo |
-| *Optional 6th:* **ChatGPT** (OpenAI) | Extra fan-out lane — enterprise/regulated-industry contrast; paid tier fixes free-tier truncation | paid tier | $20+/mo |
-| *Optional:* NotebookLM | Source-grounded sanity check over your own documents (free with Gemini) | included | $0 |
+| **ChatGPT** (OpenAI) | Fan-out lane — enterprise and regulated-industry contrast. The default plan adds it when you ask, or when that is what reaches three runnable lanes. The evidence-count fallback can also select it, after Perplexity and Gemini. A paid tier avoids the free-tier truncation. | paid tier | $20+/mo |
+| **NotebookLM** | Fan-out lane when the kickoff selects it: when you ask, when that reaches three runnable lanes, for a client pitch, and for a health kickoff. It also grounds a dossier in documents you upload. | included with Gemini | $0 |
 
-**Minimum to start:** Claude + any 2 of the others. **Standard:** the five lanes. **Full:** five + ChatGPT.
+**At least three runnable lanes, including Claude on the web with extended thinking.** The selection rules are in the paragraph above this table.
 
-> ⚠️ **Jurisdiction rule:** DeepSeek, Kimi, and Qwen are China-hosted. What matters is where your prompt data goes, not whose model it is — so for anything sensitive, keep the decorrelated lane but route it through self-hosted or Western-hosted inference instead of the consumer web UI (see §7). Italy's data regulator restricted DeepSeek's consumer service in 2025; check your own jurisdiction's stance.
+> ⚠️ **Jurisdiction rule:** the decorrelated lane in this release is DeepSeek, and its consumer web UI is China-hosted. What matters is where your prompt data goes, not whose model it is — so for anything sensitive, keep the lane but route it through self-hosted or Western-hosted inference instead of the consumer web UI (see §7). Italy's data regulator restricted DeepSeek's consumer service in 2025; check your own jurisdiction's stance. Kimi and Qwen are not Phase 2 agents in this tree.
 
 ---
 
@@ -115,7 +115,7 @@ This is the highest-leverage piece: one lane from a *different training lineage*
 1. Open Cowork (or Claude Code) in your workspace folder.
 2. Say: *"Run the research-orchestrator skill. New research project. Topic: `<your question>`."*
 3. It asks where dossiers should live (first run only), which use case you're running, and a handful of context questions — then builds the decomposition and stages ready-to-paste prompts, one file per lane.
-4. Open your AI tabs, paste each prompt (enable each tool's Deep Research / DeepSearch mode), run them in parallel, save each output back into the dossier folder as `02-<agent>.md`.
+4. Open your AI tabs, paste each prompt (enable each tool's Deep Research / DeepSearch mode), run them in parallel, save each output back into the dossier folder as `02-<lane_id>.md`.
 5. Say *"Phase 2 outputs are saved"* — it checks the outputs against two quality gates, builds the contradiction matrix, verifies citations (Firecrawl), and walks you to the final dossier.
 6. Route the dossier wherever you need it (blog, video, slides, decision brief).
 

@@ -463,7 +463,7 @@ Then write the assignments below it, each headed `## Assignment <n> of N — <SQ
 A competitor, source, vendor, or lead the operator names between the Phase-1 gate and the first saved lane output can still be added — the lanes have not yet answered anything, so they can all still answer the same question.
 
 1. **Check the window.** Legal until the first `02-<lane_id>.md` exists. After that, a new lead is a Phase-3 gap note, a Step 4.8 top-up, or a separate kickoff — say which and why. Editing prompts once some lanes have answered leaves the lanes answering different questions, and the contradiction matrix compares them as though they had not.
-2. **Add it to the sub-questions it actually bears on** — not to every lane — phrased as an `[operator-named]` lead under the standing seed-trust rule: *"the operator names `<X>` as a candidate to investigate; establish independently whether it is relevant and what is true of it."* **Never as a fact.** An operator-named fact entered here is a contaminant with the operator's signature on it, and five lanes will repeat it back as corroboration.
+2. **Add it to the sub-questions it actually bears on** — not to every lane — phrased as an `[operator-named]` lead under the standing seed-trust rule: *"the operator names `<X>` as a candidate to investigate; establish independently whether it is relevant and what is true of it."* **Never as a fact.** An operator-named fact entered here is a contaminant with the operator's signature on it, and the other lanes will repeat it back as corroboration.
 3. **Regenerate the staged files** from the amended decomposition, **re-run the Phase-1 gate**, and record the additional PASS in `00-context.md` with what was added. Re-run the contaminant sweep (Step 2.1).
 
 #### Step 2.1b — Late input arrival (a document arrives after Phase 0 closed)
@@ -511,7 +511,7 @@ If NotebookLM is included for this project (brownfield, ebook with private corpu
 
 > "Additionally for NotebookLM: upload the relevant private corpus to a NotebookLM notebook, then run the prompt from `02a-prompts-notebooklm.md`. Save output as `02-notebooklm.md`."
 
-If Phase 1 assigned **ChatGPT** (per the Step 0.3 inventory — the only OpenAI-lineage lane; the assignment rule expects it whenever the operator holds it):
+If Phase 1 assigned **ChatGPT** (the only OpenAI-lineage lane; the kickoff adds it when the operator asks, or when that is what reaches three runnable lanes):
 
 > "Additionally open **ChatGPT** (Deep Research): paste contents of `02a-prompts-chatgpt.md`. Submit. Save output as `02-chatgpt.md`."
 

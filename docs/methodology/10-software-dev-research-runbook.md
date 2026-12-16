@@ -181,11 +181,11 @@ Either pattern produces files in `<code-workspace>\dossiers\<topic-slug>\`:
 | 3 | Grok (SuperGrok) | DeepSearch toggle | `02-grok.md` |
 | 4 | Claude.ai web (separate tab, NOT in this project) | Web search enabled | `02-claude.md` |
 | 5 | **🆕 Decorrelated lane: DeepSeek (chat.deepseek.com web UI)** | **DeepThink (reasoning) mode** | `02-deepseek.md` |
-| 6 (optional) | ChatGPT (free-tier Deep Research is sufficient) | Deep Research mode | `02-chatgpt.md` |
-| 7 (optional) | Perplexity Pro (second session) | Deep Research, for cost-only multi-provider tables | `02-cost-perplexity.md` |
+| 6 | ChatGPT, when the kickoff selects it. A paid Deep Research tier avoids free-tier truncation. | Deep Research mode | `02-chatgpt.md` |
+| 7 | Perplexity Pro, second session, when the project adds a cost-only pass | Deep Research, for cost-only multi-provider tables | `02-cost-perplexity.md` |
 | 8 (brownfield only) | NotebookLM with repo docs uploaded | — | `02-notebooklm.md` |
 
-**Confidentiality caveat for the decorrelated lane (Tab 5):** `chat.deepseek.com` is China-hosted, so the consumer web UI sends your prompt out of jurisdiction. The governing question is **where the prompt data goes, not whose model it is** — so for confidential code research (internal architecture, code snippets, or otherwise business-sensitive context) the answer is to **keep the lane and change the route**, not to drop it:
+**Confidentiality caveat for the decorrelated lane:** `chat.deepseek.com` is China-hosted, so the consumer web UI sends your prompt out of jurisdiction. The governing question is **where the prompt data goes, not whose model it is** — so for confidential code research (internal architecture, code snippets, or otherwise business-sensitive context) the answer is to **keep the lane and change the route**, not to drop it:
 
 - **Western-hosted API** serving the same open weights (e.g. OpenRouter, Fireworks, Together.ai) — data stays in-region; acceptable subject to the provider's terms, and confirm the hosting region;
 - **self-hosted inference** on an internal VPS — no third-party exposure.
@@ -242,7 +242,7 @@ Either Cowork (faster turnaround, default model) or Claude.ai web (better model 
 
 ```
 Phase 2 fan-out is complete. The N agent outputs are saved at:
-- <code-workspace>\dossiers\<topic-slug>\02-<agent>.md (list all of them)
+- <code-workspace>\dossiers\<topic-slug>\02-<lane_id>.md (list all of them)
 
 Resume the research-orchestrator skill at Phase 3 (cross-examination / 
 contradiction matrix).
@@ -514,7 +514,7 @@ Skipping it costs 10 minutes saved at the cost of undetected Chairman hallucinat
 
 ### 9. The decorrelated lane is the most evidence-backed quality gate (v1.1 addition)
 
-The 2026 meta-research dossier identified that Western-lineage models make correlated errors. Five same-lineage agents agreeing is not five independent confirmations — it's roughly two effective votes' worth of signal. Adding DeepSeek (different training lineage, MoE architecture, different cultural context) as Tab 5 in Phase 2 is the single highest-leverage quality improvement in v1.1.
+The 2026 meta-research dossier identified that Western-lineage models make correlated errors. Same-lineage agents agreeing are not independent confirmations — a panel of them is roughly two effective votes' worth of signal. Adding DeepSeek (different training lineage, MoE architecture, different cultural context) as the decorrelated lane in Phase 2 is the single highest-leverage quality improvement in v1.1.
 
 For confidential work, keep the lane via a Western-hosted API or self-host — the route is what changes, not whether the lane runs; skip it only when neither is available, and then document the reason. For non-confidential work, never skip it.
 

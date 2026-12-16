@@ -192,7 +192,8 @@ The orchestrator's Phase 1 output produces ready-to-paste Phase 2 prompts per ag
 | 3 | Grok DeepSearch (SuperGrok) | Reddit, X community sentiment, recent reviews | `02-grok.md` |
 | 4 | Claude, strongest available model (web search, separate tab from this project) | Cross-cutting synthesis, contrarian framing | `02-claude.md` |
 | 5 | **🆕 DeepSeek (chat.deepseek.com web UI, DeepThink mode)** | **Error decorrelation — non-Western training lineage** | `02-deepseek.md` |
-| 6 | ChatGPT Deep Research — include whenever the agent-access inventory (Step 0.3) shows the operator has it | The only OpenAI-lineage lane: leaving it out drops a whole training lineage from the fan-out | `02-chatgpt.md` |
+
+ChatGPT is not in that default stack. The kickoff adds it when the operator asks, or when that is what reaches three runnable lanes. It is the only OpenAI-lineage lane, and its output is `02-chatgpt.md`.
 
 For non-confidential content research (which is most content projects — hair products, health, biohacking, methodology), the DeepSeek web UI is the right tool. For any confidential content (client data, HIPAA-equivalent material, business-sensitive context), the question is where the prompt data goes, not whose model it is — keep the lane but change the route: a Western-hosted DeepSeek API (confirm the hosting region) or self-hosted inference. Drop the lane only when neither route is available.
 
@@ -210,7 +211,7 @@ Files follow the standard convention: prompts staged as `02a-prompts-<lane_id>.m
 
 **WordPress SEO (06):**
 - 6th agent (on top of the 5-agent base): Perplexity in STANDARD (not Deep Research) mode — runs the "top 10 Google UK results for <primary keyword>" query to surface what competitors say. Output as `02-serp-analysis.md`. Critical for differentiation.
-- ChatGPT Deep Research (7th, optional if not already in the base stack per the inventory) — enterprise/regulated-industry contrast and the OpenAI lineage
+- ChatGPT Deep Research, when the kickoff selected it and it is not already in the base stack — enterprise and regulated-industry contrast, and the OpenAI lineage
 
 **Market / product research with affiliate links:**
 - Same as WordPress SEO above
@@ -218,17 +219,17 @@ Files follow the standard convention: prompts staged as `02a-prompts-<lane_id>.m
 - Add: explicit search for "ingredients to avoid" or "common failure modes" — surfaces what reviews miss
 
 **YouTube script (03):**
-- The 5-agent base stack (including the decorrelated lane) is the default
-- Optional 6th: NotebookLM with your channel's prior videos (if you have a corpus) — keeps tone and audience consistent
+- The default stack, including the decorrelated lane, is the one in the table above
+- NotebookLM joins when the kickoff selects it. When the channel has prior videos, upload them so tone and audience stay consistent.
 
 **Health content (07) — different stack:**
-- Tab 1: **Elicit** (mandatory) — structured extraction from RCTs and meta-analyses
-- Tab 2: **Consensus** (mandatory) — yes/no/maybe consensus on binary intervention questions
-- Tab 3: **Perplexity Pro Deep Research** — citations + recent practical applications
-- Tab 4: **Gemini Deep Research** — PubMed and journal coverage
-- Tab 5: **NotebookLM** with curated PDFs (McGill, Attia, etc.) uploaded
-- Tab 6: Grok DeepSearch (low weight — community signal only, clearly tagged)
-- Tab 7: **🆕 DeepSeek — the decorrelated lane** (DeepThink, low-to-medium weight) — error decorrelation against the Western-model consensus on the framing/synthesis sub-questions. Health research routinely touches HIPAA-equivalent or client data, so route via a Western-hosted API or self-host per the base-stack rule, never the consumer web UI.
+- **Elicit** — a health kickoff requires this lane. Structured extraction from RCTs and meta-analyses.
+- **Consensus** — a health kickoff requires this lane. Yes/no/maybe consensus on binary intervention questions.
+- **Perplexity Pro Deep Research** — citations + recent practical applications
+- **Gemini Deep Research** — PubMed and journal coverage
+- **NotebookLM** with curated PDFs (McGill, Attia, etc.) uploaded
+- Grok DeepSearch (low weight — community signal only, clearly tagged)
+- **🆕 DeepSeek — the decorrelated lane** (DeepThink, low-to-medium weight) — error decorrelation against the Western-model consensus on the framing/synthesis sub-questions. Health research routinely touches HIPAA-equivalent or client data, so route via a Western-hosted API or self-host per the base-stack rule, never the consumer web UI.
 - Claude (strongest available model) in web search — for synthesis questions only
 
 For health content, the Phase 1 decomposition prompt **must** demand evidence-strength tagging (STRONG / MODERATE / WEAK). This is what makes the health overlay valuable.
@@ -249,7 +250,7 @@ These show up as Cowork suggestions and need to be overridden when wrong:
 
 - **Elicit / Consensus** for non-health content. They surface academic literature; product research, market analysis, YouTube content, and most blog topics aren't evaluated on RCT-grade evidence. Override unless the topic intersects empirical research questions.
 - **Felo** unless you're researching non-English sources. Even then, default Felo for free; pay only if hitting limits.
-- **Suprmind / Genspark / multi-model aggregators.** You have the five-lane manual fan-out working; aggregator subscriptions don't add value at your volume.
+- **Suprmind / Genspark / multi-model aggregators.** The selected lanes already run as separate tabs; aggregator subscriptions don't add value at your volume.
 
 ### Phase 2 sanity check (3 minutes — same as software dev)
 

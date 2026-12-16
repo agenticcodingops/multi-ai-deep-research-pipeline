@@ -67,13 +67,13 @@ If the user has an existing convention, respect it. If they're unsure, suggest `
 
 ### Step 4 — Confirm tool stack
 
-Confirm the user has access to the standard five-lane stack:
+Confirm the user has access to the lanes this kickoff will run. The default plan is Perplexity, Gemini, Grok, Claude, and DeepSeek. A kickoff needs at least three runnable lanes, and at least two of those are evidence or decorrelated.
 
 - Claude, on a paid plan (this project — Chairman + decomposition)
 - Perplexity Pro (Phase 2 fan-out)
 - Gemini Pro (Phase 2 fan-out)
 - SuperGrok (Phase 2 fan-out)
-- DeepSeek — the decorrelated lane (Phase 2 fan-out). **Not optional:** every fan-out includes a different-lineage model. Web UI for non-confidential work; for confidential work the route changes to a Western-hosted API or self-host (never dropped unless no compliant route exists) — see the master methodology's decorrelated-lane rule.
+- DeepSeek — the decorrelated lane (Phase 2 fan-out). The default plan includes it when a compliant route exists. Web UI for non-confidential work; for confidential work the route changes to a Western-hosted API or self-host (never dropped unless no compliant route exists) — see the master methodology's decorrelated-lane rule.
 
 Plus per-use-case agents:
 - **NotebookLM** (free with Gemini Pro) — **required for health content**: it runs the mandatory final-dossier source-grounding pass at the Phase-5 exit check (see `07-overlay-health-content.md`) in addition to serving as a fan-out lane with vetted source PDFs. Recommended for spec-driven dev (with repo docs uploaded), ebooks (with curated PDFs), client-pitch presentations (with the client's public materials), classical/non-English primary-text research (with source texts uploaded)
@@ -93,13 +93,13 @@ Once the above are confirmed:
 3. Run the decomposition prompt with the user's research question and decision context.
 4. Output the JSON for the user to save as `<dossier-root>/<topic-slug>/01-decomposition.md`.
 
-Then explicitly hand off to Phase 2: tell the user to open five browser tabs (Perplexity, Gemini, Grok, Claude.ai, DeepSeek — the decorrelated lane), paste the assigned sub-questions per agent into each, and start them in parallel within 60 seconds.
+Then explicitly hand off to Phase 2: tell the user to open one browser tab for each lane Phase 1 assigned, paste the assigned sub-questions into each, and start them in parallel within 60 seconds.
 
 ### Step 6 — Wait for Phase 2 outputs
 
 Let the user run Phase 2 in parallel browser tabs — that work happens outside this chat.
 
-When the user returns with the five agent outputs (or attaches them), run Phase 3 (cross-examination / contradiction matrix) using the prompt from `01-prompts-library.md`.
+When the user returns with the outputs from the lanes that ran (or attaches them), run Phase 3 (cross-examination / contradiction matrix) using the prompt from `01-prompts-library.md`.
 
 ### Step 7 — Phase 4 verification handoff
 

@@ -23,7 +23,7 @@ Every research project produces a folder of numbered markdown artifacts on disk:
 <dossier-root>/<topic-slug>/
 ├── 00-context.md           # Original question, decision context, attached source materials
 ├── 01-decomposition.md     # Phase 1 output: sub-questions + agent assignments (JSON)
-├── 02-<agent>.md           # Phase 2: one per agent (perplexity, gemini, grok, claude, chatgpt, + decorrelated lane)
+├── 02-<lane_id>.md         # Phase 2: one file per lane (default ids: perplexity, gemini, grok, claude, deepseek)
 ├── 03-conflict-map.md      # Phase 3: contradiction matrix + agreements + gaps
 ├── 04-verified-sources.md  # Phase 4: surviving citations
 ├── 04-rejected.md          # Phase 4: fabricated/unsupported citations (audit trail)
@@ -41,7 +41,7 @@ For software projects, after Phase 5 the `05-dossier.md` file migrates into the 
 | Phase | Tool | What you do | Wall-clock | Output artifact |
 |---|---|---|---|---|
 | **1. Decomposition** | Claude, strongest available model (this project) | Run decomposition prompt with research question | 5 min | `01-decomposition.md` |
-| **2. Parallel fan-out** | Perplexity + Gemini + Grok + Claude **+ ≥1 decorrelated lane** — the five standard lanes (separate tabs) ± ChatGPT (optional sixth) ± NotebookLM | Submit assigned sub-questions simultaneously to all agents | 25 min wall (5–15 min per agent, parallel) | `02-<agent>.md` × 5–7 |
+| **2. Parallel fan-out** | Perplexity, Gemini, Grok, Claude, and one DeepSeek decorrelated lane, in separate tabs. The kickoff adds ChatGPT, then NotebookLM, when the operator asks or when that is what reaches three runnable lanes. A client pitch also selects NotebookLM. A health kickoff also selects NotebookLM, Elicit, and Consensus. If fewer than two selected lanes are evidence or decorrelated, it adds the first available agent not yet selected, in the order Perplexity, Gemini, ChatGPT, NotebookLM, Elicit, and Consensus. | Submit assigned sub-questions simultaneously to all agents | 25 min wall (5–15 min per agent, parallel) | `02-<lane_id>.md`, one file per lane |
 | **3. Cross-examination** | Claude, strongest available model (fresh chat in this project) | Paste all agent outputs, run contradiction matrix prompt | 10 min | `03-conflict-map.md` |
 | **4. Citation verification** | Firecrawl + manual + Claude URL-plausibility check | Verify URLs; deep-check 5 load-bearing claims | 15 min | `04-verified-sources.md` + `04-rejected.md` |
 | **4.5 Eval gate** *(NEW; optional)* | Cowork/Claude Code | Optional calibration: run a small golden-set regression check before synthesis (see Decision rules) | 5 min | inline note in `00-context.md` |
@@ -64,8 +64,8 @@ Use this table to assign sub-questions in Phase 1 and to weight agents in Phase 
 | **Gemini Deep Research** | Source volume (100+ pages), Google ecosystem, multimodal, native charts | Maximum breadth, scientific literature, Drive/Docs integration | Included in Gemini Pro |
 | **Grok DeepSearch (SuperGrok)** | Real-time web + X/Twitter, breaking news, recent vendor announcements | Latest releases (last 30 days), social signal, GitHub/community sentiment | $30/mo |
 | **Claude (strongest available model) + web search** | Self-verification, careful long-context reasoning over uploaded files, synthesis | Cross-cutting / synthesis sub-questions; uploaded reference docs | Bundled in paid Claude plans |
-| **ChatGPT Deep Research** | Enterprise/regulated case studies, long written reports | **Optional sixth lane** — enterprise contrast, regulated-industry patterns | ChatGPT Pro — Pro Deep Research (avoids the free-tier truncation + dead-citation issue) |
-| **🆕 Decorrelated lane (DeepSeek — consumer web UI for non-confidential work; Western-hosted API or self-hosted for confidential; Kimi/Qwen optional)** | **Error decorrelation** via non-Western training lineage + cheap reasoning | **EVERY fan-out** — to break model monoculture (see Quality bar) | Free web UI / API cents / self-host VPS |
+| **ChatGPT Deep Research** | Enterprise/regulated case studies, long written reports | Fan-out lane. The default plan adds it when the operator asks, or when that is what reaches three runnable lanes. | ChatGPT Pro — Pro Deep Research (avoids the free-tier truncation + dead-citation issue) |
+| **🆕 Decorrelated lane (DeepSeek only — consumer web UI for non-confidential work; Western-hosted API or self-hosted for confidential)** | **Error decorrelation** via non-Western training lineage + cheap reasoning | **EVERY fan-out** — to break model monoculture (see Quality bar) | Free web UI / API cents / self-host VPS |
 | **NotebookLM** (optional) | Source-grounded RAG over your own corpus — cannot hallucinate beyond uploaded sources | You have a private corpus the public web doesn't index well | Free with Gemini Pro |
 | **Elicit / Consensus** (optional) | Structured extraction / consensus over academic papers | Health, biohacking, peer-reviewed claims only | Free tiers |
 
