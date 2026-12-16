@@ -25,6 +25,6 @@ The arrows are the order of a run that does not select overlay 13. They are not 
 
 Phase 2 accepts only Perplexity, Gemini, Grok, Claude, ChatGPT, DecorrelatedLane, NotebookLM, Elicit, and Consensus. DecorrelatedLane is DeepSeek. A kickoff needs at least three runnable lanes, and at least two of those are evidence or decorrelated. Scite is a Phase 4 check for health citations, not a research lane.
 
-Use case 1 is the spec-driven overlay. Phase 6 copies the dossier into the repository and hands it to Spec Kit, Kiro, or cc-sdd. Those files describe that handoff. They do not describe a separate spec-driven delivery product.
+Use case 1 is the spec-driven overlay. Phase 6 copies the dossier into the repository and hands it to Spec Kit, Kiro, or cc-sdd. Those files describe that handoff, which is what exists today. A wider spec-driven delivery flow is planned and not built: see the [roadmap](../ROADMAP.md#spec-driven-delivery).
 
 Sources: [kickoff builder](../../plugins/multi-ai-research/skills/research-kickoff-builder/SKILL.md), [requirements check](../../plugins/multi-ai-research/skills/research-requirements-check/SKILL.md), [orchestrator](../../plugins/multi-ai-research/skills/research-orchestrator/SKILL.md), [kickoff contract](../../plugins/multi-ai-research/skills/research-kickoff-builder/references/kickoff-contract.md), [deliberation overlay](../methodology/13-overlay-deliberation-modes.md), [how to run a project](../how-to-run-a-project.md).
