@@ -52,9 +52,9 @@ explicitly framed as such).
 | **Perplexity Pro Deep Research** | High | Citation-backed claims you'll show on screen as receipts; comparison tables |
 | **Gemini Deep Research** | Medium | Benchmark data, comparison tables, multi-source breadth |
 | **Claude (strongest available model) + web search** | Medium | Cross-cutting trade-off framing; useful for the "what's actually changed" sub-question |
-| **🆕 DeepSeek — the decorrelated lane (DeepThink)** | Medium | The v1.1 mandatory fifth lane: a non-Western training lineage whose errors don't correlate with the Western stack, so its disagreements are real signal. For confidential work, route via a Western-hosted API or self-host rather than the consumer web UI. |
+| **🆕 DeepSeek — the decorrelated lane (DeepThink)** | Medium | A non-Western training lineage whose errors do not correlate with the Western stack, so its disagreements are real signal. For confidential work, route via a Western-hosted API or self-host rather than the consumer web UI. |
 
-**Optional sixth agent:** ChatGPT free tier (or via OpenRouter) for a contrarian counter-prompt — sometimes useful to pressure-test a strong narrative before committing.
+ChatGPT joins this stack when the kickoff selects it. A contrarian counter-prompt can pressure-test a strong narrative before you commit to it.
 
 ---
 
