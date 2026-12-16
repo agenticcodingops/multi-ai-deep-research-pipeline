@@ -23,7 +23,7 @@ Every research project produces a folder of numbered markdown artifacts on disk:
 <dossier-root>/<topic-slug>/
 ├── 00-context.md           # Original question, decision context, attached source materials
 ├── 01-decomposition.md     # Phase 1 output: sub-questions + agent assignments (JSON)
-├── 02-<agent>.md           # Phase 2: one per agent (perplexity, gemini, grok, claude, chatgpt, + decorrelated lane)
+├── 02-<lane_id>.md         # Phase 2: one file per lane (default ids: perplexity, gemini, grok, claude, deepseek)
 ├── 03-conflict-map.md      # Phase 3: contradiction matrix + agreements + gaps
 ├── 04-verified-sources.md  # Phase 4: surviving citations
 ├── 04-rejected.md          # Phase 4: fabricated/unsupported citations (audit trail)
@@ -41,7 +41,7 @@ For software projects, after Phase 5 the `05-dossier.md` file migrates into the 
 | Phase | Tool | What you do | Wall-clock | Output artifact |
 |---|---|---|---|---|
 | **1. Decomposition** | Claude, strongest available model (this project) | Run decomposition prompt with research question | 5 min | `01-decomposition.md` |
-| **2. Parallel fan-out** | Perplexity, Gemini, Grok, Claude, and one DeepSeek decorrelated lane, in separate tabs. The kickoff adds ChatGPT or NotebookLM when the operator asks, or when that is what reaches three runnable lanes. | Submit assigned sub-questions simultaneously to all agents | 25 min wall (5–15 min per agent, parallel) | `02-<agent>.md`, one file per lane |
+| **2. Parallel fan-out** | Perplexity, Gemini, Grok, Claude, and one DeepSeek decorrelated lane, in separate tabs. The kickoff adds ChatGPT, then NotebookLM, when the operator asks or when that is what reaches three runnable lanes. A client pitch also selects NotebookLM. A health kickoff also selects NotebookLM, Elicit, and Consensus. If fewer than two selected lanes are evidence or decorrelated, it adds the first available agent not yet selected, in the order Perplexity, Gemini, ChatGPT, NotebookLM, Elicit, and Consensus. | Submit assigned sub-questions simultaneously to all agents | 25 min wall (5–15 min per agent, parallel) | `02-<lane_id>.md`, one file per lane |
 | **3. Cross-examination** | Claude, strongest available model (fresh chat in this project) | Paste all agent outputs, run contradiction matrix prompt | 10 min | `03-conflict-map.md` |
 | **4. Citation verification** | Firecrawl + manual + Claude URL-plausibility check | Verify URLs; deep-check 5 load-bearing claims | 15 min | `04-verified-sources.md` + `04-rejected.md` |
 | **4.5 Eval gate** *(NEW; optional)* | Cowork/Claude Code | Optional calibration: run a small golden-set regression check before synthesis (see Decision rules) | 5 min | inline note in `00-context.md` |

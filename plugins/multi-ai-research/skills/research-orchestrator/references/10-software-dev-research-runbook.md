@@ -242,7 +242,7 @@ Either Cowork (faster turnaround, default model) or Claude.ai web (better model 
 
 ```
 Phase 2 fan-out is complete. The N agent outputs are saved at:
-- <code-workspace>\dossiers\<topic-slug>\02-<agent>.md (list all of them)
+- <code-workspace>\dossiers\<topic-slug>\02-<lane_id>.md (list all of them)
 
 Resume the research-orchestrator skill at Phase 3 (cross-examination / 
 contradiction matrix).

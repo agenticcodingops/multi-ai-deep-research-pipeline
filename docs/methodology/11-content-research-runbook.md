@@ -220,7 +220,7 @@ Files follow the standard convention: prompts staged as `02a-prompts-<lane_id>.m
 
 **YouTube script (03):**
 - The default stack, including the decorrelated lane, is the one in the table above
-- NotebookLM joins when the kickoff selects it and the channel has prior videos to upload. It keeps tone and audience consistent.
+- NotebookLM joins when the kickoff selects it. When the channel has prior videos, upload them so tone and audience stay consistent.
 
 **Health content (07) — different stack:**
 - **Elicit** — a health kickoff requires this lane. Structured extraction from RCTs and meta-analyses.
