@@ -67,7 +67,7 @@ If the user has an existing convention, respect it. If they're unsure, suggest `
 
 ### Step 4 — Confirm tool stack
 
-Confirm the user has access to the standard five-lane stack:
+Confirm the user has access to the default plan (Perplexity, Gemini, Grok, Claude, and DeepSeek):
 
 - Claude, on a paid plan (this project — Chairman + decomposition)
 - Perplexity Pro (Phase 2 fan-out)

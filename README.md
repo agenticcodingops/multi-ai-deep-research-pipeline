@@ -21,7 +21,7 @@ That installs all three skills — `research-kickoff-builder` (interviews you in
 
 ## What it costs to run
 
-Roughly **$80–110/month** for the standard five-lane setup (Claude, Perplexity, Gemini, Grok, plus a free or cheap DeepSeek route), or nearly free at minimum viable with three lanes. Dated price table and tiers: [SETUP.md](SETUP.md).
+Roughly **$80–110/month** for the default plan (Claude, Perplexity, Gemini, Grok, plus a free or cheap DeepSeek route), or nearly free at minimum viable with three lanes. Dated price table and tiers: [SETUP.md](SETUP.md).
 
 ## Where to start
 

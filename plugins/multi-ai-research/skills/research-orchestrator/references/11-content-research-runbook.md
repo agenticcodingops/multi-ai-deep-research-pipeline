@@ -225,11 +225,11 @@ Files follow the standard convention: prompts staged as `02a-prompts-<lane_id>.m
 **Health content (07) — different stack:**
 - **Elicit** — a health kickoff requires this lane. Structured extraction from RCTs and meta-analyses.
 - **Consensus** — a health kickoff requires this lane. Yes/no/maybe consensus on binary intervention questions.
-- Tab 3: **Perplexity Pro Deep Research** — citations + recent practical applications
-- Tab 4: **Gemini Deep Research** — PubMed and journal coverage
-- Tab 5: **NotebookLM** with curated PDFs (McGill, Attia, etc.) uploaded
-- Tab 6: Grok DeepSearch (low weight — community signal only, clearly tagged)
-- Tab 7: **🆕 DeepSeek — the decorrelated lane** (DeepThink, low-to-medium weight) — error decorrelation against the Western-model consensus on the framing/synthesis sub-questions. Health research routinely touches HIPAA-equivalent or client data, so route via a Western-hosted API or self-host per the base-stack rule, never the consumer web UI.
+- **Perplexity Pro Deep Research** — citations + recent practical applications
+- **Gemini Deep Research** — PubMed and journal coverage
+- **NotebookLM** with curated PDFs (McGill, Attia, etc.) uploaded
+- Grok DeepSearch (low weight — community signal only, clearly tagged)
+- **🆕 DeepSeek — the decorrelated lane** (DeepThink, low-to-medium weight) — error decorrelation against the Western-model consensus on the framing/synthesis sub-questions. Health research routinely touches HIPAA-equivalent or client data, so route via a Western-hosted API or self-host per the base-stack rule, never the consumer web UI.
 - Claude (strongest available model) in web search — for synthesis questions only
 
 For health content, the Phase 1 decomposition prompt **must** demand evidence-strength tagging (STRONG / MODERATE / WEAK). This is what makes the health overlay valuable.
@@ -250,7 +250,7 @@ These show up as Cowork suggestions and need to be overridden when wrong:
 
 - **Elicit / Consensus** for non-health content. They surface academic literature; product research, market analysis, YouTube content, and most blog topics aren't evaluated on RCT-grade evidence. Override unless the topic intersects empirical research questions.
 - **Felo** unless you're researching non-English sources. Even then, default Felo for free; pay only if hitting limits.
-- **Suprmind / Genspark / multi-model aggregators.** You have the five-lane manual fan-out working; aggregator subscriptions don't add value at your volume.
+- **Suprmind / Genspark / multi-model aggregators.** The selected lanes already run as separate tabs; aggregator subscriptions don't add value at your volume.
 
 ### Phase 2 sanity check (3 minutes — same as software dev)
 
