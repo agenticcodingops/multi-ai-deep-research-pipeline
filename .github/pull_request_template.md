@@ -1,0 +1,16 @@
+<!--
+Thank you, but this repository does not accept outside pull requests. It is generated from a private
+source repository at each release, so a change made here has nothing to merge into.
+
+Please open an issue instead, and describe the problem rather than attaching a patch:
+https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/issues/new/choose
+
+For a security vulnerability, do not open an issue or a pull request. Follow the security policy:
+https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/security/policy
+
+The section below is for maintainers.
+-->
+
+## What changed and why
+
+## How it was checked
