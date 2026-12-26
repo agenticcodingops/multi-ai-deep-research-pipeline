@@ -5,8 +5,8 @@ source repository at each release, so a change made here has nothing to merge in
 Please open an issue instead, and describe the problem rather than attaching a patch:
 https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/issues/new/choose
 
-For a security vulnerability, do not open an issue or a pull request. Follow the security policy:
-https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/security/policy
+For a security vulnerability, do not open an issue or a pull request. Report it privately:
+https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/security/advisories/new
 
 The section below is for maintainers.
 -->
