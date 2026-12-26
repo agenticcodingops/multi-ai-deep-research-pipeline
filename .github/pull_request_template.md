@@ -7,6 +7,7 @@ https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/issues/new/c
 
 For a security vulnerability, do not open an issue or a pull request. Report it privately:
 https://github.com/agenticcodingops/multi-ai-deep-research-pipeline/security/advisories/new
+If that page is not available, open an issue that asks for a private contact, and leave out all details.
 
 The section below is for maintainers.
 -->
